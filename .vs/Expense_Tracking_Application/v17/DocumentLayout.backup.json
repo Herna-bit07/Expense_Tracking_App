@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\herna\\source\\repos\\Expense_Tracking_Application\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5BBDB0D7-D8F1-4869-95FB-4555CA674338}|Expense_Tracking_Application.pyproj|C:\\Users\\herna\\source\\repos\\Expense_Tracking_Application\\Expense_Tracking_Application.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{5BBDB0D7-D8F1-4869-95FB-4555CA674338}|Expense_Tracking_Application.pyproj|solutionrelative:Expense_Tracking_Application.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BBDB0D7-D8F1-4869-95FB-4555CA674338}|Expense_Tracking_Application.pyproj|C:\\Users\\herna\\source\\repos\\Expense_Tracking_Application\\expense_log.csv||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{5BBDB0D7-D8F1-4869-95FB-4555CA674338}|Expense_Tracking_Application.pyproj|solutionrelative:expense_log.csv||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BBDB0D7-D8F1-4869-95FB-4555CA674338}|Expense_Tracking_Application.pyproj|C:\\Users\\herna\\source\\repos\\Expense_Tracking_Application\\Expense.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{5BBDB0D7-D8F1-4869-95FB-4555CA674338}|Expense_Tracking_Application.pyproj|solutionrelative:Expense.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "expense_log.csv",
+              "DocumentMoniker": "C:\\Users\\herna\\source\\repos\\Expense_Tracking_Application\\expense_log.csv",
+              "RelativeDocumentMoniker": "expense_log.csv",
+              "ToolTip": "C:\\Users\\herna\\source\\repos\\Expense_Tracking_Application\\expense_log.csv",
+              "RelativeToolTip": "expense_log.csv",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002120|",
+              "WhenOpened": "2026-06-23T23:58:58.482Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Expense_Tracking_Application.py",
+              "DocumentMoniker": "C:\\Users\\herna\\source\\repos\\Expense_Tracking_Application\\Expense_Tracking_Application.py",
+              "RelativeDocumentMoniker": "Expense_Tracking_Application.py",
+              "ToolTip": "C:\\Users\\herna\\source\\repos\\Expense_Tracking_Application\\Expense_Tracking_Application.py",
+              "RelativeToolTip": "Expense_Tracking_Application.py",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAAAFIAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-06-24T02:02:07.837Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Expense.py",
+              "DocumentMoniker": "C:\\Users\\herna\\source\\repos\\Expense_Tracking_Application\\Expense.py",
+              "RelativeDocumentMoniker": "Expense.py",
+              "ToolTip": "C:\\Users\\herna\\source\\repos\\Expense_Tracking_Application\\Expense.py",
+              "RelativeToolTip": "Expense.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-06-23T15:38:40.5Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
